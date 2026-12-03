@@ -5,7 +5,7 @@
   "main": "./dist/index.cjs",
   "module": "./dist/index.mjs",
   "scripts": {
-    "dev": "tsx ./index.ts",
+    "dev": "bun ./index.ts",
     "build": "unbuild",
     "stub": "unbuild --stub"
   },
@@ -15,8 +15,7 @@
   ],
   "license": "ISC",
   "dependencies": {
-    "axios": "^1.7.2",
-    "tsx": "4.7.1"
+    "axios": "^1.7.2"
   },
   "devDependencies": {
     "@types/node": "18.19.25",
